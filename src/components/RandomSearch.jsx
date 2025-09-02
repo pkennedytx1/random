@@ -1,0 +1,22 @@
+import { ResultCard } from "./ResultCard"
+import { SearchInput } from "./SearchInput"
+import { useState } from "react"
+
+export const RandomSearch = () => {
+    // State exists in this component
+    const [activity, setActivity] = useState([])
+    
+    console.log(activity)
+    return(
+        <div>
+            <h1>Activities Randomized</h1>
+            {/* SearchInput is a child component of RandomSearch */}
+            <SearchInput
+                // Passing the setter to the child - SearchInput
+                setActivity={setActivity}
+            />
+            {/* ResultCard is a child component of RandomSearch */}
+            <ResultCard activity={activity}/>
+        </div>
+    )
+}
