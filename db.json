@@ -2,11 +2,48 @@
   "favorites": [
     {
       "id": "2e5a",
-      "random_id": "123456"
+      "random_id": "123456",
+      "name": "Howdy"
     },
     {
       "id": "13f0",
-      "random_id": "45678"
+      "random_id": "45678",
+      "name": "Mas"
+    },
+    {
+      "id": "cf81",
+      "random_id": "45608",
+      "name": "Test Name"
+    },
+    {
+      "id": "fe5e",
+      "name": "Create a meal plan for the coming week",
+      "random_id": "3491470"
+    },
+    {
+      "id": "0f5a",
+      "name": "Learn how to make an Alexa skill",
+      "random_id": "1592381"
+    },
+    {
+      "id": "10cb",
+      "name": "Make a budget",
+      "random_id": "4379552"
+    },
+    {
+      "id": "ccb7",
+      "name": "Think of a new business idea",
+      "random_id": "6808057"
+    },
+    {
+      "id": "d56c",
+      "name": "Make a simple musical instrument",
+      "random_id": "7091374"
+    },
+    {
+      "id": "8d5f",
+      "name": "Research a topic you're interested in",
+      "random_id": "3561421"
     }
   ]
 }

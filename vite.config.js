@@ -6,8 +6,14 @@ export default defineConfig({
   plugins: [react()],
   server: {
     proxy: {
-      '/api': {
+      '/random-api': {
         target: 'https://bored-api.appbrewery.com',
+        changeOrigin: true,
+        rewrite: (path) => path.replace(/^\/random-api/, ''),
+        secure: true,
+      },
+      '/api': {
+        target: 'http://localhost:3001',
         changeOrigin: true,
         rewrite: (path) => path.replace(/^\/api/, ''),
         secure: true,

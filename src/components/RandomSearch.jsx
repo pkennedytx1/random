@@ -1,3 +1,4 @@
+import { Favorites } from "./Favorites"
 import { ResultCard } from "./ResultCard"
 import { SearchInput } from "./SearchInput"
 import { useState } from "react"
@@ -5,6 +6,7 @@ import { useState } from "react"
 export const RandomSearch = () => {
     // State exists in this component
     const [activity, setActivity] = useState([])
+    const [loadFavorites, setLoadFavorites] = useState(0)
     
     console.log(activity)
     return(
@@ -16,7 +18,12 @@ export const RandomSearch = () => {
                 setActivity={setActivity}
             />
             {/* ResultCard is a child component of RandomSearch */}
-            <ResultCard activity={activity}/>
+            <ResultCard
+                activity={activity}
+                setLoadFavorites={setLoadFavorites}
+                loadFavorites={loadFavorites}
+            />
+            <Favorites loadFavorites={loadFavorites} />
         </div>
     )
 }
