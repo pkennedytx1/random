@@ -2,6 +2,7 @@ import { Favorites } from "./Favorites"
 import { ResultCard } from "./ResultCard"
 import { SearchInput } from "./SearchInput"
 import { useState } from "react"
+import { UserInfo } from "./UserInfo"
 
 export const RandomSearch = () => {
     // State exists in this component
@@ -11,6 +12,7 @@ export const RandomSearch = () => {
     console.log(activity)
     return(
         <div>
+            <UserInfo />
             <h1>Activities Randomized</h1>
             {/* SearchInput is a child component of RandomSearch */}
             <SearchInput

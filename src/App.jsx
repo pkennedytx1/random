@@ -1,10 +1,13 @@
 import { RandomSearch } from "./components/RandomSearch"
+import { UserProvider } from "./contexts/UserContext"
 
 function App() {
-
+  
   return (
     <>
-      <RandomSearch />
+      <UserProvider>
+        <RandomSearch />
+      </UserProvider>
     </>
   )
 }
